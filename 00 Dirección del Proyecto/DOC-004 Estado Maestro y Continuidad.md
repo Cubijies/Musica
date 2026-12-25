@@ -27,7 +27,7 @@ Registro operativo único del proyecto. Se actualiza al cierre de cada bloque de
 - **Integración:** primera versión de la matriz de evidencia (0.1) y de la matriz de hipótesis (0.1).
 - **Estructura documental:** corregida en copia (YAML, alias, dimensiones, nombres). Reauditoría: ver [[BIT-001 Bitácora de cambios 2026-12-18]].
 
-## 2. Inventario (102 notas; vault v3.1)
+## 2. Inventario (103 notas Markdown visibles en main tras BIT-004)
 | Carpeta | Notas |
 |---|---|
 | 00 Dirección del Proyecto | 6 |
@@ -37,7 +37,7 @@ Registro operativo único del proyecto. Se actualiza al cierre de cada bloque de
 | 04_FUNDAMENTOS_CONCEPTUALES | 2 |
 | 05 Dimensiones | 10 |
 | 06 Síntesis | 7 |
-| 07 Bitácora y Decisiones | 5 |
+| 07 Bitácora y Decisiones | 6 |
 | 08 Analisis Crítico | 21 |
 | La arquitectura neural de recuerdos autobiográficos evocados por la música - PMC.pdf | 0 |
 
