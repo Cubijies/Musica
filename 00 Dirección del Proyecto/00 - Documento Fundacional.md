@@ -1,6 +1,8 @@
 ---
 tipo: documento_directivo
 id: DOC-000
+aliases:
+  - "DOC-000"
 titulo: "Arquitectura neuronal de la memoria musical"
 subtipo: documento_fundacional
 version: "1.0"

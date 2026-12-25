@@ -1,7 +1,8 @@
-
 ---
 tipo: analisis_critico
 id: ANA-FORD-2011-001
+aliases:
+  - "ANA-FORD-2011-001"
 titulo: Análisis crítico de Ford, Addis y Giovanello (2011)
 estado_trabajo: desarrollado
 proyecto: ARQUITECTURA_MEMORIA_MUSICAL
@@ -378,3 +379,15 @@ https://doi.org/10.1016/j.neuropsychologia.2011.04.032
 Texto completo:
 
 https://pmc.ncbi.nlm.nih.gov/articles/PMC3137744/
+
+## Adenda de verificación contra la fuente (2026-12-18)
+
+*El texto anterior no se modificó.* Verificado con el texto completo del manuscrito de autor (PMC3137744, mediante extracto). Referencia, muestra y métodos principales coinciden con la nota. Diferencias a considerar:
+
+1. **Limitaciones.** El análisis atribuye al artículo limitaciones que son propias (muestra, familiaridad del control, evaluación retrospectiva, falta de verificación externa, ausencia de estudio longitudinal). Las limitaciones que los **autores** declaran son: solo se modelaron dos fases, no se probaron estrategias directa y generativa, la tarea control implicaba búsqueda intencional y la comparación con Janata (2009) es especulativa. Conviene mantener separados ambos grupos.
+2. **"Facilita".** El estudio no tiene comparador con otras claves; solo permite decir que los recuerdos evocados tenían poco ensayo autoinformado (alrededor de 1,5 sobre 4), no que la música los facilite.
+3. **Imagen.** Específico > general incluye también parietal superior izquierdo y prefrontal ventrolateral; la corteza prefrontal dorsomedial es izquierda. La nota solo menciona lóbulo temporal medial bilateral y prefrontal dorsomedial.
+4. **Transiciones.** Faltaba el desglose: 74,1 % de los ensayos sin cambio de nivel, 21,6 % con transición (34,7 % general→específico, 23 % periodo→general, 16 % específico→general, 14 % periodo→específico).
+5. **No verificado** por el lector: ventana de búsqueda de 2 s, selección aleatoria de las dos dimensiones valoradas, estribillos en los fragmentos, instrucción previa "personal", lengua nativa inglesa y ausencia de antecedentes clínicos.
+
+Expediente completo: [[Ford_2011_Busqueda_Memorias_Especificas_Generales]] y [[EVD_FORD_2011_Especificidad_y_Actividad_Neural]].

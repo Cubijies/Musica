@@ -1,6 +1,8 @@
 ---
 tipo: fundamento_conceptual
 id: FUN-MEAM-003
+aliases:
+  - "FUN-MEAM-003"
 titulo: Memoria autobiográfica episódica y semántica
 subtitulo: Especificidad, conciencia autonoética y experiencia de revivir
 proyecto: ARQUITECTURA_MEMORIA_MUSICAL

@@ -1,7 +1,8 @@
-
 ---
 tipo: auditoria_instrumental
 id: ANA-JANATA-2007-INSTRUMENTOS
+aliases:
+  - "ANA-JANATA-2007-INSTRUMENTOS"
 titulo: Verificación de instrumentos y variables afectivas en Janata et al. (2007)
 estado_trabajo: verificado_con_limites
 proyecto: ARQUITECTURA_MEMORIA_MUSICAL

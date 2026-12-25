@@ -1,6 +1,8 @@
 ---
 tipo: evidencia
 id: EVD-JANATA-2007-02
+aliases:
+  - "EVD-JANATA-2007-02"
 titulo: "Relación entre evocación musical, emoción y nostalgia"
 subtipo: correlato_afectivo
 version: 1

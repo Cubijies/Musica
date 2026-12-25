@@ -1,7 +1,8 @@
-
 ---
 tipo: publicacion
 id: PUB-ELHAJ-POSTAL-2012
+aliases:
+  - "PUB-ELHAJ-POSTAL-2012"
 titulo: Music Enhances Autobiographical Memory in Mild Alzheimer's Disease
 autores:
   - Mohamad El Haj
@@ -13,6 +14,7 @@ volumen: 38
 numero: 1
 paginas: 30-41
 doi: 10.1080/03601277.2010.515897
+nivel_lectura: parcial
 estado_trabajo: analizado
 proyecto: ARQUITECTURA_MEMORIA_MUSICAL
 dimensiones:

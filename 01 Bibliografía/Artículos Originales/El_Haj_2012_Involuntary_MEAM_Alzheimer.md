@@ -1,6 +1,8 @@
 ---
 tipo: publicacion
 id: PUB-ELHAJ-2012
+aliases:
+  - "PUB-ELHAJ-2012"
 titulo: The involuntary nature of music-evoked autobiographical memories in Alzheimer's disease
 autores:
   - Mohamad El Haj
@@ -13,6 +15,7 @@ numero: 1
 paginas: 238-246
 doi: 10.1016/j.concog.2011.12.005
 pmid: 22265372
+nivel_lectura: resumen
 estado_trabajo: analizado
 proyecto: ARQUITECTURA_MEMORIA_MUSICAL
 dimensiones:

@@ -1,7 +1,8 @@
-
 ---
-tipo: dimension
+tipo: analisis_critico
 id: ANA-ELHAJ-2012
+aliases:
+  - "ANA-ELHAJ-2012"
 titulo: Análisis crítico de la naturaleza involuntaria de los recuerdos autobiográficos evocados por música en Alzheimer
 subtipo: analisis_critico
 version: 1.0
@@ -197,3 +198,12 @@ La diferencia entre ambas posibilidades será central para comprender la arquite
 - [[ANA-JANATA-2009]]
 - [[EVD-ELHAJ-2012-01]]
 - [[Kaiser_Berntsen_2023_Revision_Clinica_MEAM]]
+
+---
+## Adenda de verificación (2026-12-19)
+**Estudio:** El Haj, Fasotti y Allain (2012), Conscious Cogn 21(1):238–246; en línea 20-01-2012; DOI 10.1016/j.concog.2011.12.005; PMID 22265372.
+**Nivel de lectura real:** resumen, *highlights* y la revisión de Kaiser et al. (2022); **métodos y resultados no leídos**.
+**Verificado:** tres grupos de 16; música elegida de 2 min frente a silencio; en silencio se pedía relatar un acontecimiento y en música se preguntaba por recuerdos durante la escucha; mayor especificidad con música en Alzheimer; recuperación más rápida.
+**No verificado:** MMSE 23,13 (Kaiser da 21,9, pero confunde con Postal: no concluyente), edades de jóvenes y mayores, batería ejecutiva y correlaciones, interacción grupo×condición, ayuda familiar en la elección. «Perfil emocional más positivo» debe leerse «más emocional» hasta leer el texto.
+**Dim. 6:** manipulada: condición (silencio/música personal). Medidas: especificidad, latencia, valencia, funciones ejecutivas. No medidas: familiaridad, agrado, atención. Sin control auditivo no musical: la especificidad de la música **no está probada**.
+**Dim. 7:** «involuntario» es interpretación de los autores; las instrucciones difieren entre condiciones y esa diferencia puede explicar parte del efecto. Experimento discriminante: misma instrucción en todas las condiciones con música personal, música familiar no autobiográfica, música desconocida y ruido.

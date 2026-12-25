@@ -1,6 +1,8 @@
 ---
 tipo: documento_directivo
 id: DOC-002
+aliases:
+  - "DOC-002"
 titulo: "Mapa Maestro de Investigación Transversal"
 subtipo: arquitectura_de_investigacion
 version: "1.0"

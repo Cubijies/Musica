@@ -1,9 +1,17 @@
 ---
 tipo: publicacion
 id: PUB-JANATA-2007
+aliases:
+  - "PUB-JANATA-2007"
 titulo: "Characterization of music-evoked autobiographical memories"
 subtipo: articulo_original
 version: 1
+anio: 2007
+autores:
+  - Petr Janata
+  - Stefan T. Tomic
+  - Sonja K. Rakowski
+nivel_lectura: resumen
 estado_trabajo: analizado
 proyecto: ARQUITECTURA_MEMORIA_MUSICAL
 dimensiones:

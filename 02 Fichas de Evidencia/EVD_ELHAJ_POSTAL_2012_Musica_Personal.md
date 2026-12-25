@@ -1,6 +1,9 @@
 ---
 tipo: evidencia
 id: EVD-ELHAJ-POSTAL-2012-01
+aliases:
+  - "EVD-ELHAJ-POSTAL-2012-01"
+  - "El_Haj_2012_Comparacion_Musica_Personal_Vivaldi"
 titulo: La música elegida personalmente facilita la recuperación autobiográfica en pacientes con Alzheimer
 subtipo: resultado_experimental
 version: 1.0

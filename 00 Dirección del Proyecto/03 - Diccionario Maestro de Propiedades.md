@@ -1,11 +1,27 @@
+---
+tipo: documento_directivo
+id: DOC-003
+aliases:
+  - DOC-003
+titulo: "Diccionario Maestro de Propiedades v1.1"
+subtipo: "diccionario"
+version: "1.1"
+estado_trabajo: vigente
+proyecto: ARQUITECTURA_MEMORIA_MUSICAL
+fecha_creacion: 2026-12-11
+fecha_revision: 2026-12-18
+tags:
+  - diccionario
+---
+
 # DOCUMENTO 03 — DICCIONARIO MAESTRO DE PROPIEDADES
 
 ## Arquitectura neuronal de la memoria musical
 
-**Versión:** 1.0  
-**Fecha:** 11 de diciembre de 2026  
+**Versión:** 1.1  
+**Fecha:** 11 de diciembre de 2026 (v1.0) · 18 de diciembre de 2026 (v1.1)  
 **Sistema documental:** Obsidian  
-**Estado:** Propuesta normativa inicial
+**Estado:** Vigente. La v1.0 se conserva en [[03a - Diccionario Maestro de Propiedades v1.0 (archivado)]]. Cambios justificados en [[DEC-001 Diccionario v1.1 y convenciones]].
 
 ---
 
@@ -126,6 +142,13 @@ Valores permitidos:
 |`decision`|Decisión metodológica o de organización.|
 |`sintesis`|Integración crítica de resultados.|
 |`bitacora`|Registro de actividades y avances.|
+|`analisis_critico`|**(v1.1)** Análisis crítico de una publicación o de un grupo de publicaciones.|
+|`auditoria_estadistica`|**(v1.1)** Auditoría de los análisis estadísticos de una publicación.|
+|`auditoria_metodologica`|**(v1.1)** Auditoría metodológica o comparativa.|
+|`auditoria_instrumental`|**(v1.1)** Verificación de los instrumentos utilizados por una publicación.|
+|`metodologia`|**(v1.1)** Protocolo o norma de método.|
+|`fundamento_conceptual`|**(v1.1)** Nota de fundamentos conceptuales que sostiene el marco del proyecto.|
+|`documento_maestro`|**(v1.1)** Documento de integración y control de evidencia.|
 
 Regla: una nota tendrá un único valor `tipo`.
 
@@ -168,6 +191,13 @@ Valores permitidos:
 |`provisionalmente_cerrada`|Desarrollo suficiente por el momento, sujeto a reapertura.|
 |`vigente`|Documento normativo actualmente aplicable.|
 |`archivada`|Nota conservada, pero sin actividad actual.|
+|`analizado`|**(v1.1)** Publicación o ficha con análisis completo del nivel de lectura indicado.|
+|`revisado`|**(v1.1)** Nota revisada una vez por el director operativo.|
+|`provisional`|**(v1.1)** Contenido útil pero sujeto a ampliación; no citar como definitivo.|
+|`en_desarrollo`|**(v1.1)** Nota en elaboración.|
+|`desarrollado`|**(v1.1)** Elaboración suficiente, pendiente de auditoría.|
+|`verificado_con_limites`|**(v1.1)** Verificada con límites declarados en el cuerpo.|
+|`documento_base`|**(v1.1)** Documento de método base, aún sin vigencia formal.|
 
 Importante: `vigente` se utilizará principalmente en documentos directivos y decisiones. No significa que una hipótesis o afirmación científica esté demostrada.
 
@@ -229,6 +259,24 @@ Interpretación:
 Esta puntuación sirve para distribuir tiempo y recursos. No mide la calidad ni la certeza de la evidencia.
 
 No se asignará prioridad automáticamente a todas las notas. Se utilizará principalmente en preguntas, dimensiones y líneas de investigación.
+
+## 4.7. Propiedades y convenciones añadidas en v1.1
+
+|Propiedad|Tipo|Uso|
+|---|---|---|
+|`aliases`|Lista|Propiedad nativa de Obsidian. Se usa para que los enlaces por identificador (`EVD-JANATA-2007-01`) o por nombres antiguos resuelvan sin editar los cuerpos.|
+|`anio`|Número|**Año de edición impresa** (volumen o fascículo). Sin tilde.|
+|`anio_en_linea`|Número|Año de primera publicación electrónica, solo cuando difiere de `anio`.|
+|`tipo_evidencia`|Texto|`directa_meam`, `indirecta_memoria_autobiografica`, `indirecta_memoria_musical`, `indirecta_emocion_memoria`, `clinica_complementaria`, `indirecta_contexto`. Según el apartado 6 de la Matriz integradora.|
+|`nivel_lectura`|Texto|`texto_completo`, `parcial`, `resumen`, `no_leido`, `previo_sin_reverificar` (publicación analizada antes de v1.1 cuya lectura no se ha vuelto a comprobar). Obligatoria en publicaciones: indica hasta dónde se leyó la fuente.|
+|`pmcid`|Texto|Identificador PubMed Central, si existe.|
+|`volumen`, `numero`, `paginas`, `revista`|Texto|Datos de la edición.|
+
+Convenciones:
+- `proyecto` admite el identificador `ARQUITECTURA_MEMORIA_MUSICAL` como texto; la nota raíz es [[Arquitectura de la Memoria Musical]].
+- Se toleran propiedades heredadas ya presentes en notas anteriores: `fecha`, `version`, `subtipo`, `fuente_principal`.
+- Una fuente solo puede tener `estado_evidencia` por encima de E1 cuando se haya leído al menos en `parcial`.
+- Un valor "no verificado" es un dato válido: es preferible a una cifra inventada.
 
 # 5. Propiedades específicas por clase de nota
 
@@ -607,3 +655,10 @@ El sistema no debe facilitar únicamente la acumulación de publicaciones. Debe 
 ---
 
 **Fin del Documento 03 — Diccionario Maestro de Propiedades v1.0**
+
+---
+
+## Registro de cambios
+
+- **v1.1 (2026-12-18).** Se añaden valores a `tipo` y `estado_trabajo` que el proyecto ya usaba, las propiedades de la sección 4.7 y la regla de año de edición. No se alteró ninguna regla previa. Justificación y propiedades afectadas en [[DEC-001 Diccionario v1.1 y convenciones]].
+- **v1.0 (2026-12-11).** Propuesta normativa inicial.

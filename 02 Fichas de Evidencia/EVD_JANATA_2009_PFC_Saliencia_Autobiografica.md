@@ -1,6 +1,9 @@
 ---
 tipo: evidencia
 id: EVD-JANATA-2009-01
+aliases:
+  - "EVD-JANATA-2009-01"
+  - "Evidencia - Corteza prefrontal medial y saliencia autobiográfica"
 titulo: "Corteza prefrontal medial y saliencia autobiográfica musical"
 subtipo: correlato_neural
 version: 1
@@ -45,7 +48,16 @@ Existe una asociación entre la saliencia autobiográfica musical y la actividad
 Un estudio experimental original. Requiere contraste con investigaciones independientes.
 
 ## Estudios que deben compararse
-- [[Soundtrack of Life 2022]]
-- [[Music-Evoked Nostalgia Hennessy 2025]]
-- [[Ren y Brown 2024]]
-- [[Vuong 2026]]
+- [[Falcon_2022_Soundtrack_of_Life_fMRI|Falcon et al. (2022), Soundtrack of life]]
+- "Music-Evoked Nostalgia, Hennessy 2025": PENDIENTE DE VERIFICAR (no localizada; no consta en el historial). Sin enlace hasta confirmar su existencia.
+- [[Ren_Brown_2024_Memoria_Jerarquica_Musica|Ren y Brown (2024)]]
+- "Vuong 2026": PENDIENTE DE VERIFICAR (no localizada; no consta en el historial). Sin enlace hasta confirmar su existencia.
+
+
+## Adenda de verificación (2026-12-18)
+
+Se sustituyeron los cuatro enlaces rotos de "Estudios que deben compararse". Falcon et al. (2022) y Ren y Brown (2024) tienen ya expediente. Las otras dos referencias no pudieron localizarse y quedan como texto, no como estudios por comparar, hasta verificarlas. Véase [[SIN-001 Matriz de correspondencia]].
+
+---
+## Adenda de verificación (2026-12-19)
+Las dos citas antes marcadas «PENDIENTE DE VERIFICAR» quedan así: **Hennessy et al. (2025)** existe: Hennessy, S., Janata, P., Ginsberg, T., Kaplan, J. y Habibi, A., *Human Brain Mapping*, DOI 10.1002/hbm.70181 (fecha exacta de publicación no verificada). Respecto a **Vuong 2026**: no se localizó ningún estudio de 2026; lo más cercano es Vuong et al. (2025), véase [[SIN-007 Verificación bibliográfica 2026-12-19]]. Lectura de Janata (2009): véase [[Janata_2009_Analisis_Critico]].

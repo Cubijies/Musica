@@ -1,7 +1,8 @@
-
 ---
 tipo: documento_maestro
-id: MET-MEAM-003
+id: MAT-MEAM-001
+aliases:
+  - MAT-MEAM-001
 titulo: Matriz integradora y modelo de investigación MEAM
 proyecto: ARQUITECTURA_MEMORIA_MUSICAL
 estado_trabajo: documento_base

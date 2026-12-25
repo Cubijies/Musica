@@ -1,7 +1,8 @@
-
 ---
 tipo: evidencia
 id: EVD-ELHAJ-2013-01
+aliases:
+  - "EVD-ELHAJ-2013-01"
 titulo: La exposición musical mejora características lingüísticas de las narraciones autobiográficas en pacientes con Alzheimer
 subtipo: resultado_experimental
 version: 1.0

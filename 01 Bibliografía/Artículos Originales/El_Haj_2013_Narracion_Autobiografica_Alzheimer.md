@@ -1,6 +1,8 @@
 ---
 tipo: publicacion
 id: PUB-ELHAJ-2013
+aliases:
+  - "PUB-ELHAJ-2013"
 titulo: Effects of music on autobiographical verbal narration in Alzheimer's disease
 autores:
   - Mohamad El Haj
@@ -13,6 +15,7 @@ volumen: 26
 numero: 6
 paginas: 691-700
 doi: 10.1016/j.jneuroling.2013.06.001
+nivel_lectura: parcial
 estado_trabajo: analizado
 proyecto: ARQUITECTURA_MEMORIA_MUSICAL
 dimensiones:

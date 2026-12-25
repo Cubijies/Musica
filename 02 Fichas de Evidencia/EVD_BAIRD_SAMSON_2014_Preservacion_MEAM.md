@@ -1,6 +1,8 @@
 ---
 tipo: evidencia
 id: EVD-BAIRD-SAMSON-2014-01
+aliases:
+  - "EVD-BAIRD-SAMSON-2014-01"
 titulo: "Evocación autobiográfica musical después de lesión cerebral adquirida"
 fuente_principal: "[[Baird_Samson_2014_MEAM_Lesion_Cerebral]]"
 estado_trabajo: analizado

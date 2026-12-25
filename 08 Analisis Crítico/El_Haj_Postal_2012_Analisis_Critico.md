@@ -1,6 +1,8 @@
 ---
-tipo: dimension
+tipo: analisis_critico
 id: ANA-ELHAJ-POSTAL-2012
+aliases:
+  - "ANA-ELHAJ-POSTAL-2012"
 titulo: Análisis crítico de la facilitación de la memoria autobiográfica mediante música en Alzheimer
 subtipo: analisis_critico
 version: 1.0
@@ -168,3 +170,12 @@ Esta pregunta conecta directamente con la investigación sobre la formación y p
 - [[Janata_2009_Analisis_Critico]]
 - [[El_Haj_2012_Involuntary_MEAM_Alzheimer]]
 - [[EVD-ELHAJ-POSTAL-2012-01]]
+
+---
+## Adenda de verificación (2026-12-19)
+**Estudio:** El Haj, Postal y Allain (2012), Educ Gerontol 38(1):30–41; DOI 10.1080/03601277.2010.515897 (los autores son *El Haj, Postal y Allain*; corregir cualquier otra atribución).
+**Nivel de lectura:** parcial/texto vía ResearchGate con resumen automático; PDF no cotejado. Las cifras de la nota coinciden con el texto (TEMPau 2,25/2,58/3,33; t(11)=4,18 y 2,34; palabras emocionales 1,92/3,12/3,46; r = 0,61 y 0,75).
+**Precisiones:** controles MMSE 25–30; Vivaldi = *La primavera* (Lucerne Festival Strings, Baumgartner); algunos pacientes solo nombraron un artista y la familia ayudó; dos piezas elegidas duraron menos de 2 min. Vivaldi también superó al silencio (p<0,05): la ventaja no es exclusiva de la música personal. Palabras positivas: **interacción grupo×condición significativa** F(1,22)=10,00; las negativas bajaron con música (0,63 frente a 1,38). Controles en techo.
+**Tipo de recuperación:** voluntaria, narración de 5 min tras la exposición: facilitación, no evocación involuntaria.
+**Atribución:** la limitación «no se midió la familiaridad de Vivaldi» es inferencia del proyecto. Los autores proponen la emoción positiva como mecanismo (teoría de logro de metas) y sugieren su uso como intervención no farmacológica.
+**Sin evaluar:** control auditivo no musical, estado de ánimo, atención, latencia.

@@ -1,6 +1,8 @@
 ---
 tipo: metodologia
 id: MET-MEAM-002
+aliases:
+  - "MET-MEAM-002"
 titulo: "Protocolo multidimensional de análisis de estudios MEAM"
 estado_trabajo: vigente
 proyecto: ARQUITECTURA_MEMORIA_MUSICAL

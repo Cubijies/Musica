@@ -1,6 +1,8 @@
 ---
 tipo: auditoria_estadistica
 id: ANA-JANATA-2009-ESTADISTICA
+aliases:
+  - "ANA-JANATA-2009-ESTADISTICA"
 titulo: Auditoría estadística y neurofuncional de Janata (2009)
 estado_trabajo: verificado_con_limites
 proyecto: ARQUITECTURA_MEMORIA_MUSICAL

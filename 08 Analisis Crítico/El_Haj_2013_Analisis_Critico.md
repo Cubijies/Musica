@@ -1,7 +1,8 @@
-
 ---
-tipo: dimension
+tipo: analisis_critico
 id: ANA-ELHAJ-2013
+aliases:
+  - "ANA-ELHAJ-2013"
 titulo: Análisis crítico de los efectos de la música sobre la narración autobiográfica en Alzheimer
 subtipo: analisis_critico
 version: 1.0
@@ -186,3 +187,12 @@ La pregunta que deja abierta es:
 - [[El_Haj_2012_Analisis_Critico]]
 - [[El_Haj_2012_Music_Enhances_Autobiographical_Memory]]
 - [[EVD-ELHAJ-2013-01]]
+
+---
+## Adenda de verificación (2026-12-19)
+**Estudio:** El Haj, Clément, Fasotti y Allain (2013), J Neurolinguistics 26(6):691–700; recibido 31-05-2013, aceptado 05-06-2013; DOI 10.1016/j.jneuroling.2013.06.001.
+**Nivel de lectura:** parcial (texto vía ResearchGate con resumen automático; PDF no cotejado). La Tabla 1 de la nota coincide con el texto.
+**Precisiones:** la mejora lingüística aparece **también en controles** (p<0,05 a p<0,001); solo el TEMPau mejora únicamente en Alzheimer (controles en techo, 3,94). Fluidez con «P» aplicada tras la narración (2 min); un codificador ciego; 15 % evaluado por un segundo evaluador (ICC ≥ 0,81).
+**Interpretación de los autores:** el área de Broca como «principal sustrato neural», por analogía con la afasia de Broca y la terapia de entonación melódica, **sin neuroimagen**. La nota lo había suavizado como «posible participación».
+**Muestra:** 28 por grupo, seleccionados de estudios previos. Que 28 = 16 + 12 es **inferencia del proyecto**; si fuera cierta, los datos se reutilizaron y no son evidencia independiente.
+**Sin evaluar:** control auditivo no musical, familiaridad, latencia, ánimo. La recuperación fue voluntaria; el carácter «involuntario» se toma de trabajo previo y no se comprobó.

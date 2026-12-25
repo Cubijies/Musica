@@ -1,6 +1,8 @@
 ---
-tipo: dimension
+tipo: auditoria_metodologica
 id: ANA-AUDITORIA-MODULADORES-001
+aliases:
+  - "ANA-AUDITORIA-MODULADORES-001"
 titulo: "Auditoría de variables moduladoras de la memoria autobiográfica evocada por música"
 subtipo: auditoria_metodologica
 estado_trabajo: en_desarrollo

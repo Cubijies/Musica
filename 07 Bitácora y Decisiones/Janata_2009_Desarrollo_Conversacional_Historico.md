@@ -1,23 +1,22 @@
 ---
-tipo: publicacion
-id: PUB-JANATA-2009
-titulo: "The neural architecture of music-evoked autobiographical memories"
-subtipo: articulo_original
-version: 1
-estado_trabajo: analizado
+tipo: bitacora
+id: REG-JANATA-2009-DESARROLLO
+aliases:
+  - REG-JANATA-2009-DESARROLLO
+titulo: "Registro histórico del desarrollo conversacional del análisis de Janata (2009)"
+estado_trabajo: archivada
 proyecto: ARQUITECTURA_MEMORIA_MUSICAL
-dimensiones:
-  - recuperacion_autobiografica
-  - arquitectura_neural
-  - memoria_musical
 fecha_creacion: 2026-12-12
-fecha_revision: 2026-12-12
+fecha_revision: 2026-12-19
 tags:
-  - memoria-musical-autobiografica
-  - neurociencia
-  - fMRI
+  - registro-historico
   - Janata
+  - MEAM
+  - desarrollo-conversacional
 ---
+
+> **Naturaleza documental:** archivo histórico del desarrollo conversacional inicial. Se conserva íntegro para trazabilidad. No constituye la ficha bibliográfica canónica ni sustituye el análisis crítico vigente. La ficha bibliográfica canónica está en [[Janata_2009_Arquitectura_Neural_MEAM]] y el análisis crítico en [[Janata_2009_Analisis_Critico]].
+
 # **Fase I. Análisis científico del estudio de Petr Janata (2009)**
 
 **Artículo:** _The neural architecture of music-evoked autobiographical memories_  

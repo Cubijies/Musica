@@ -1,6 +1,9 @@
 ---
-tipo: dimension
+tipo: analisis_critico
 id: ANA-JANATA-2009
+aliases:
+  - "ANA-JANATA-2009"
+  - "Análisis crítico - Modelo neural de Janata 2009"
 titulo: Análisis crítico de la arquitectura neural de los recuerdos autobiográficos evocados por música
 subtipo: analisis_critico
 version: 1.0
@@ -217,3 +220,18 @@ Esta distinción es decisiva para nuestra investigación: **identificar las regi
 [[El_Haj_2012_Involuntary_MEAM_Alzheimer]]
 
 La siguiente investigación debe examinar si la música puede actuar como una señal perceptiva capaz de desencadenar recuerdos autobiográficos involuntarios y cómo se manifiesta ese fenómeno en personas con enfermedad de Alzheimer.
+
+---
+## Adenda de verificación (2026-12-19)
+**Nivel de lectura:** texto completo del cuerpo principal (versión en español de PMC2758676, traducción automática; no se contrastó con el inglés; figuras y suplementos no consultados). La errata (Cereb Cortex 2010;20(1):254–255, PMC2916166) se leyó solo en su descripción.
+**Referencia:** Cereb Cortex 19(11):2579–2594; en línea 24-02-2009; DOI 10.1093/cercor/bhp008; PMID 19240137.
+**Verificado:** 13 estudiantes (11 mujeres, 18–22 años, media 20,0), seleccionados por ≥30 % de MEAM en el estudio de 2007; 30 fragmentos de 30 s en **dos pasadas de escaneo de 15 canciones en una sola sesión** (no «dos sesiones»); 341 fragmentos únicos; familiares 56,2 %; asociación autobiográfica débil o fuerte 42,3 %. Los estadísticos post-escaneo usan t(9): **10 sujetos efectivos**, no 11 ni 13.
+**Precisiones:**
+- «Mayor intensidad emocional» debe leerse como *acuerdo con «esta canción evoca una reacción emocional asociada a un evento o persona»* (t(9)=3,442). No es una medida de intensidad.
+- Estadística: GLM (SPM5). Tablas con P<0,001 sin corregir, ≥10 vóxeles; Figs. 2–3 con P<0,005 sin corregir, ≥40 vóxeles. **El hallazgo de saliencia en MPFC dorsal (Tabla 3) se informa sin corrección por comparaciones múltiples.** Solo el ROI de MPFC para familiaridad usó FDR (P<0,025): hay un ROI, no varios. El texto cita BA 9 derecho y la fila de la Tabla 3 lleva BA 8 izquierdo: discrepancia sin resolver.
+- Dos focos (MPFC dorsal y VLPFC izquierdo) coincidieron con efectos de familiaridad aunque los regresores se ortogonalizaron; el orden de ortogonalización no consta.
+- El seguimiento tonal usó F ómnibus con FWE y permutación (100 barajados); el clúster de MPFC dorsal incluyó 10 de 13 sujetos.
+- La errata corrige la normalización del sesgo de seguimiento tonal (Fig. 6 y Tabla 5). **No se verificó si cambia las conclusiones**; que el hallazgo central «se mantiene» es inferencia nuestra.
+**Atribución:** artículo de **autor único**: donde este análisis dice «los autores» debe leerse «el autor». El autor concluye que el MPFC dorsal «desempeña un papel central»; las cautelas sobre almacenamiento, suficiencia y causalidad son del proyecto, no del artículo.
+**Protocolo (lo que falta):** tabla de variables (Dim. 6) solo existe en [[AUDITORIA_JANATA_2007_2009]]; Dim. 4 (conectividad) *no examinada*; Dim. 3: latencia no analizada; Dim. 5 no aplica (adultos jóvenes sanos). Alternativa a la ausencia de lóbulo temporal medial: umbral sin corregir, n pequeño o sensibilidad de señal; experimento discriminante: misma canción con y sin instrucción de recuperar, con ROI de hipocampo.
+**Nota de bibliografía:** la nota de `01 Bibliografía` es un análisis tipo chat, no el artículo, y conserva residuos de origen (marcas de citación e imágenes de terceros). Retirarlos o reclasificarla queda pendiente de decisión.

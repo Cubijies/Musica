@@ -1,6 +1,8 @@
 ---
 tipo: evidencia
 id: EVD-ELHAJ-2012-01
+aliases:
+  - "EVD-ELHAJ-2012-01"
 titulo: La música facilita la recuperación de recuerdos autobiográficos más específicos en pacientes con Alzheimer
 subtipo: resultado_experimental
 version: 1.0

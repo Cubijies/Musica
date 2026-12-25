@@ -1,6 +1,8 @@
 ---
 tipo: auditoria_metodologica
 id: ANA-JANATA-2007-2009
+aliases:
+  - "ANA-JANATA-2007-2009"
 titulo: Auditoría comparativa de Janata et al. (2007) y Janata (2009)
 estado_trabajo: en_desarrollo
 proyecto: ARQUITECTURA_MEMORIA_MUSICAL

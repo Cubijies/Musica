@@ -1,6 +1,8 @@
 ---
-tipo: dimension
+tipo: analisis_critico
 id: ANA-BAIRD-SAMSON-2014
+aliases:
+  - "ANA-BAIRD-SAMSON-2014"
 titulo: "Análisis crítico de Baird y Samson (2014)"
 subtipo: analisis_critico
 fuente_principal: "[[Baird_Samson_2014_MEAM_Lesion_Cerebral]]"
@@ -72,3 +74,12 @@ El resultado abre una línea de investigación sobre la relación entre percepci
 4. ¿La ventaja frente a claves verbales se mantiene cuando se igualan la familiaridad, la relevancia personal y la carga emocional?
     
 5. ¿Qué redes cerebrales intervienen cuando la música permite acceder a recuerdos que otras señales no consiguen recuperar?
+
+---
+## Adenda de verificación (2026-12-19)
+**Nivel de lectura:** parcial (resumen y extracto automático del texto completo en ResearchGate, primeros 100.000 de 132.584 caracteres). No se vio el PDF de la editorial ni los estadísticos.
+**Referencia:** Neuropsychol Rehabil 24(1):125–143; DOI 10.1080/09602011.2013.858642; año impreso 2014, difusión de prensa en diciembre de 2013 (fecha en línea exacta no verificada). PMID no verificado.
+**Verificado:** 5 pacientes (4 varones, 1 mujer; 25–60 años): 3 traumáticos (casos 1, 2, 4) y 2 hipóxicos (casos 3, 5). Controles emparejados, sobre todo familiares o parejas; el caso 2 compartió control con el caso 1 (recuento de 4 controles: **inferido, no verificado**; una nota de prensa dice 5). Estímulos: 50 canciones número 1 del Billboard Hot 100 (1961–2010), extractos de 30–60 s. MEAM: 38–74 % en pacientes y 48–71 % en controles (descriptivo; «comparable» no está respaldado por estadísticos vistos). Cuatro pacientes con MEAM; el caso 5, con percepción tonal alterada (MBEA escala 19/31), ninguno. En tres pacientes la música evocó más recuerdos que la AMI.
+**Limitaciones declaradas por los autores:** serie pequeña y preliminar; condiciones música y verbal no equiparadas; localización lesional casi sin precisar (sobre todo TC); controles heterogéneos con síntomas de ánimo. **Las de «causalidad», «exactitud» y «persistencia» son del proyecto**, no vistas en el texto.
+**Matiz:** la explicación del caso 5 por déficit tonal es hipótesis de los autores, basada en un solo caso confundido con ánimo y memoria.
+**Protocolo:** incumple Dim. 5 al agrupar traumáticos e hipóxicos en una cifra (debe desglosarse por caso); falta el estado emocional (DASS-21 medido) y la tabla de variables; Dim. 4 *no examinada*.

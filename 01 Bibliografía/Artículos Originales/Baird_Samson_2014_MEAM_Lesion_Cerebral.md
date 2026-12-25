@@ -1,11 +1,13 @@
 ---
 tipo: publicacion
 id: PUB-BAIRD-SAMSON-2014
+aliases:
+  - "PUB-BAIRD-SAMSON-2014"
 titulo: "Music evoked autobiographical memory after severe acquired brain injury: Preliminary findings from a case series"
 autores:
   - A. Baird
   - S. Samson
-año: 2014
+anio: 2014
 revista: "Neuropsychological Rehabilitation"
 volumen: 24
 numero: 1
@@ -13,6 +15,7 @@ paginas: "125-143"
 doi: "10.1080/09602011.2013.858642"
 pmid: "24256344"
 subtipo: estudio_clinico
+nivel_lectura: parcial
 estado_trabajo: analizado
 proyecto: ARQUITECTURA_MEMORIA_MUSICAL
 dimensiones:

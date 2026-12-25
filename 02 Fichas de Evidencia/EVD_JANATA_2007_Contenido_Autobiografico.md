@@ -1,6 +1,8 @@
 ---
 tipo: evidencia
 id: EVD-JANATA-2007-01
+aliases:
+  - "EVD-JANATA-2007-01"
 titulo: "Contenido autobiográfico de los recuerdos evocados por música"
 subtipo: caracterizacion_fenomenologica
 version: 1

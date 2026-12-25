@@ -1,7 +1,8 @@
-
 ---
 tipo: fundamento_conceptual
 id: FUN-MEAM-004
+aliases:
+  - "FUN-MEAM-004"
 titulo: Formación y consolidación de las asociaciones musicales autobiográficas
 proyecto: ARQUITECTURA_MEMORIA_MUSICAL
 estado_trabajo: en_desarrollo
@@ -199,3 +200,13 @@ La asociación entre música y memoria autobiográfica debe entenderse como un p
 La familiaridad de una canción no equivale a una asociación autobiográfica, y la persistencia del reconocimiento musical no demuestra que el acontecimiento original permanezca íntegramente disponible.
 
 La formación y conservación de estas asociaciones constituyen un problema de investigación distinto de la evocación inmediata de recuerdos musicales.
+
+## Adenda (2026-12-18): expedientes y correcciones
+
+*El texto anterior no se modificó.* Las referencias de este fundamento tienen ahora expediente propio:
+[[Janata_2007_Caracterizacion_MEAM]] · [[LaBar_Cabeza_2006_Neurociencia_Memoria_Emocional]] · [[Janata_2009_Arquitectura_Neural_MEAM]] · [[Kaiser_Berntsen_2023_Revision_Clinica_MEAM]] · [[Jakubowski_Francini_2023_Familiaridad_Expresion_Emocional]] · [[McClay_2023_Estados_Emocionales_Estructura_Episodica]].
+
+Matices a tener en cuenta al leer las secciones 4 a 6 (detalle en [[SIN-003 Correcciones a afirmaciones previas]]):
+- La sección 6 dice que McClay y colaboradores "demostraron" el efecto; es más exacto "mostraron, en un paradigma en línea con objetos neutros y música original".
+- Las hipótesis H1 a H5 se evalúan ahora en [[SIN-006 Matriz de hipótesis]], donde H1 y H5 se desdoblan.
+- Las referencias a LaBar y Cabeza (2006) descansan en una lectura de resumen.
