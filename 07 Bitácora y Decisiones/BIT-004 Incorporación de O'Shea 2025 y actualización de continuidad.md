@@ -87,7 +87,11 @@ No se recrearon ni sobrescribieron esas notas. La actualización de DOC-004 deja
 - La nota crítica ampliada de Lesiuk.
 - Las fichas de evidencia previas y los documentos aprobados.
 
-## 8. Próximo control
+## 8. Conteo final del repositorio
+
+Tras crear esta bitácora, el árbol de `main` contiene 103 archivos Markdown. El inventario actualizado queda registrado en DOC-004. Este conteo no incluye la nota crítica de O'Shea que permanece local y todavía no se ha sincronizado.
+
+## 9. Próximo control
 
 Una vez sincronizadas las dos notas críticas locales, verificar:
 
