@@ -9,7 +9,7 @@ version: "1.1"
 estado_trabajo: vigente
 proyecto: ARQUITECTURA_MEMORIA_MUSICAL
 fecha_creacion: 2026-12-18
-fecha_revision: 2026-12-19
+fecha_revision: 2026-12-25
 tags:
   - estado
   - continuidad
@@ -19,10 +19,10 @@ tags:
 
 Registro operativo único del proyecto. Se actualiza al cierre de cada bloque de trabajo. Si se abre una conversación nueva, se empieza por aquí.
 
-**Última actualización:** 2026-12-19 (vault v3.1; véase [[BIT-003 Resolución de auditoría v3.1]])
+**Última actualización:** 2026-12-25 (incorporación documental de O'Shea et al. 2025; véase [[BIT-004 Incorporación de O'Shea 2025 y actualización de continuidad]])
 
 ## 1. Fase y estado
-- **Fase I (naturaleza del fenómeno):** núcleo documentado. Ampliado con Ford, Kaiser, Jakubowski, Nawaz y Lesiuk.
+- **Fase I (naturaleza del fenómeno):** núcleo documentado. Ampliado con Ford, Kaiser, Jakubowski, Nawaz, Lesiuk y O'Shea et al. (2025).
 - **Fase II (formación y consolidación):** iniciada. El corpus sigue sin evidencia directa de **formación** de asociaciones ([[SIN-005 Matriz de evidencia]]).
 - **Integración:** primera versión de la matriz de evidencia (0.1) y de la matriz de hipótesis (0.1).
 - **Estructura documental:** corregida en copia (YAML, alias, dimensiones, nombres). Reauditoría: ver [[BIT-001 Bitácora de cambios 2026-12-18]].
@@ -31,14 +31,14 @@ Registro operativo único del proyecto. Se actualiza al cierre de cada bloque de
 | Carpeta | Notas |
 |---|---|
 | 00 Dirección del Proyecto | 6 |
-| 01 Bibliografía | 31 |
-| 02 Fichas de Evidencia | 18 |
+| 01 Bibliografía | 28 |
+| 02 Fichas de Evidencia | 20 |
 | 03_METODOLOGIA | 3 |
 | 04_FUNDAMENTOS_CONCEPTUALES | 2 |
 | 05 Dimensiones | 10 |
 | 06 Síntesis | 7 |
 | 07 Bitácora y Decisiones | 5 |
-| 08 Analisis Crítico | 20 |
+| 08 Analisis Crítico | 21 |
 | La arquitectura neural de recuerdos autobiográficos evocados por la música - PMC.pdf | 0 |
 
 **Inventario histórico de v2 (88 notas; no describe el vault vigente):**
@@ -78,6 +78,7 @@ Registro operativo único del proyecto. Se actualiza al cierre de cada bloque de
 | 8 | Texto completo de la cohorte 2025 (razones de riesgo, ajustes) | Pendiente |
 | 9 | Separar el registro conversacional de Janata 2009 de la ficha bibliográfica canónica | **Resuelto** ([[BIT-003 Resolución de auditoría v3.1]]) |
 | 10 | Leer Matt et al. (1992), Bower y Mayer, y verificar datos de Ucros | Pendiente |
+| 11 | Integrar O'Shea et al. (2025) en bibliografía y matriz de evidencia; sincronizar análisis crítico local | **Parcial**: publicación y dos fichas EVD incorporadas en main; nota crítica local no visible en main al cierre de esta revisión |
 
 ## 6. Verificaciones abiertas
 - PMID: LaBar y Cabeza, El Haj 2015, Salimpoor, Janata 2007, Baird, Ren y Brown, Kaiser; fascículo de Ren y Brown.
@@ -87,3 +88,12 @@ Registro operativo único del proyecto. Se actualiza al cierre de cada bloque de
 
 ## 7. Pregunta rectora y límites
 Pregunta central: [[MATRIZ_INTEGRADORA_Y_MODELO_DE_INVESTIGACION_MEAM]], sección 1. La hipótesis preventiva (¿escuchar música antigua protege la memoria?) **no tiene evidencia directa**: véase [[SIN-002 Evidencia clínica y preventiva de contexto]].
+
+
+## 8. Actualización documental (2026-12-25)
+
+- Se incorporó [[OShea_2025_MEAM_Envejecimiento_Saludable]] en Bibliografía, con registro de texto completo, metadatos editoriales, método, resultados y límites.
+- Se añadieron [[EVD_OSHEA_2025_Contenido_MEAM_Adultos_Mayores]] y [[EVD_OSHEA_2025_Emocion_Contenido_MEAM]] en Fichas de Evidencia. Se separaron los hallazgos descriptivos sobre contenido autobiográfico de las asociaciones entre emoción musical y categorías de recuerdo.
+- El estudio de O'Shea et al. no se considera evidencia sobre el estado de ánimo previo a la escucha: sus valoraciones se refieren a emociones atribuidas a los fragmentos musicales.
+- El inventario de la tabla refleja el árbol de archivos de la rama main después de esta incorporación (102 notas Markdown). La nota crítica de O'Shea que el usuario indica haber creado y la ampliación local de Lesiuk no estaban visibles en main durante esta revisión; no se contabilizan como cambios remotos hasta su sincronización.
+- No se elevó el estado de evidencia por encima de E1: se trata de un estudio descriptivo con análisis exploratorios y límites culturales y de clasificación.
