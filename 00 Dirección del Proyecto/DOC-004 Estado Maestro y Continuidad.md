@@ -120,3 +120,18 @@ La investigación mantiene como referencia el Documento Fundacional [[00 - Docum
 **Control de alcance:** una nueva fuente o línea solo se incorporará si resuelve una contradicción importante, verifica una afirmación central, corrige un error o resulta indispensable para cerrar una pregunta original o fundamentar una aplicación. Los asuntos relacionados pero no necesarios no abrirán ramas de trabajo.
 
 La siguiente sesión deberá comenzar por las preguntas originales y el estado real de las tareas pendientes. No se impondrá una reformulación de hipótesis sin contrastarla primero con DOC-000 y las matrices vigentes.
+
+
+## 10. Principio rector y control de continuidad (2026-12-25)
+
+- **Documento rector vigente:** [[PRINCIPIO RECTOR DEL PROYECTO]]. Establece que la finalidad central es investigar si la música puede contribuir a prevenir, retrasar, atenuar o compensar el deterioro de las capacidades mentales, y determinar qué ayuda práctica puede derivarse responsablemente de la evidencia.
+- **Decisión registrada:** [[BIT-006 Decisión rectora y control de desviaciones 2026-12-25]].
+- La memoria autobiográfica y su arquitectura neuronal son líneas instrumentales relevantes, pero no sustituyen la pregunta original ni agotan el alcance del proyecto.
+- No se ampliarán ni reformularán hipótesis antes de recuperar literalmente las hipótesis originales del planteamiento fundacional.
+- Se distinguirán evocación, facilitación, mejora funcional, mantenimiento, compensación/atenuación y prevención/retraso. Un resultado en un nivel no demuestra automáticamente otro.
+- La revisión seguirá siendo documental y crítica; no se abrirá el diseño de experimentos propios como objetivo paralelo.
+- La literatura testimonial y divulgativa podrá registrarse como indicio o conocimiento experiencial, identificando su naturaleza y sin confundirla con demostración causal.
+- La incorporación de fuentes nuevas deberá justificar qué hipótesis o vacío original ayuda a resolver y cómo contribuye a una conclusión o aplicación práctica.
+- La evaluación final deberá determinar qué estrategias pueden ayudar a las personas y con qué grado de evidencia. El libro será el medio de transferencia del conocimiento, no el fin último.
+
+**Próximo paso obligatorio:** recuperar el planteamiento y las hipótesis originales, construir una matriz de cierre y continuar únicamente con las tareas necesarias para evaluarlas y traducir los resultados en ayuda práctica cuando sea posible.
