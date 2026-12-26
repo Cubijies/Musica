@@ -2,7 +2,7 @@
 tipo: bitacora_decision
 proyecto: Arquitectura de la memoria musical
 fecha: 2026-12-25
-decision: fijacion_del_proposito_rect or_y_control_de_desviaciones
+decision: fijacion_del_proposito_y_control_de_desviaciones
 estado: vigente
 ---
 
