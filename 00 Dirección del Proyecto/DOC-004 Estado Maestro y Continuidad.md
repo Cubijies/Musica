@@ -5,7 +5,7 @@ aliases:
   - DOC-004
 titulo: "Estado Maestro y Continuidad"
 subtipo: "registro_operativo"
-version: "1.1"
+version: "1.2"
 estado_trabajo: vigente
 proyecto: ARQUITECTURA_MEMORIA_MUSICAL
 fecha_creacion: 2026-12-18
@@ -97,3 +97,26 @@ Pregunta central: [[MATRIZ_INTEGRADORA_Y_MODELO_DE_INVESTIGACION_MEAM]], secció
 - El estudio de O'Shea et al. no se considera evidencia sobre el estado de ánimo previo a la escucha: sus valoraciones se refieren a emociones atribuidas a los fragmentos musicales.
 - El inventario de la tabla refleja el árbol de archivos de la rama main después de esta incorporación (102 notas Markdown). La nota crítica de O'Shea que el usuario indica haber creado y la ampliación local de Lesiuk no estaban visibles en main durante esta revisión; no se contabilizan como cambios remotos hasta su sincronización.
 - No se elevó el estado de evidencia por encima de E1: se trata de un estudio descriptivo con análisis exploratorios y límites culturales y de clasificación.
+
+
+## 9. Dirección finalista y continuidad editorial (2026-12-25)
+
+La investigación mantiene como referencia el Documento Fundacional [[00 - Documento Fundacional]] (DOC-000). La decisión registrada en [[BIT-005 Reorientación finalista, cierre de hipótesis y traducción práctica]] aclara la prioridad operativa y editorial; no sustituye la hipótesis general ni crea hipótesis oficiales nuevas.
+
+**Finalidad:** comprender la relación entre música, memoria autobiográfica y organización neuronal para evaluar qué aplicaciones prácticas pueden fundamentarse en la evidencia y comunicarlo en un libro útil y científicamente responsable.
+
+**Método:** investigación documental de fuentes existentes. No se abre una línea de diseño o ejecución de experimentos propios.
+
+**Prioridad de trabajo:**
+1. Recuperar y conservar las preguntas e hipótesis originales tal como constan en DOC-000 y en las matrices rectoras.
+2. Completar únicamente las lecturas y auditorías necesarias para resolverlas, verificar afirmaciones centrales o corregir contradicciones.
+3. Integrar los resultados y emitir un balance explícito de cada pregunta, con sus límites.
+4. Avanzar hacia la síntesis científica y la escritura del manuscrito, evitando la expansión indefinida del corpus.
+
+**Aplicación al libro:** se prevé un capítulo práctico sobre el uso de la música para favorecer la evocación y el acceso a recuerdos autobiográficos y, si la evidencia lo permite, el mantenimiento de ese acceso. Las estrategias deberán especificar población, intervención, resultados, duración, calidad de evidencia y límites.
+
+**Distinciones obligatorias:** evocación puntual, facilitación del acceso, mantenimiento de una función y prevención/retraso del deterioro son resultados diferentes. Ninguno se inferirá automáticamente a partir de otro. En particular, la evocación de recuerdos no demuestra neuroprotección ni prevención de enfermedades neurodegenerativas.
+
+**Control de alcance:** una nueva fuente o línea solo se incorporará si resuelve una contradicción importante, verifica una afirmación central, corrige un error o resulta indispensable para cerrar una pregunta original o fundamentar una aplicación. Los asuntos relacionados pero no necesarios no abrirán ramas de trabajo.
+
+La siguiente sesión deberá comenzar por las preguntas originales y el estado real de las tareas pendientes. No se impondrá una reformulación de hipótesis sin contrastarla primero con DOC-000 y las matrices vigentes.
